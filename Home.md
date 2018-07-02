@@ -1,4 +1,4 @@
-2018年5月27日好骚网最新地址： <br/>
+2018年5月1日好骚网最新地址： <br/>
 [haosw0.com](http://www.haosw0.com)<br/>
 永久地址：<br/>
 [haosaow1.com](http://www.haosaow1.com)<br/>
