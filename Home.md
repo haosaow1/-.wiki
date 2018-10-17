@@ -1,7 +1,7 @@
 **2018年9月30日好骚网最新地址： <br/>
-haosaow3.com<br/>
-haosaow4.com<br/>
-haosaow5.com<br/>
+http://www.haosaow3.com<br/>
+http://www.haosaow4.com<br/>
+http://www.haosaow5.com<br/>
 永久地址(需翻Qiang访问)：<br/>
 haosaow1.com<br/>**
 如以上网址无法打开，请发邮件到：haosaow1#gmail.com(#换成@) 反馈。**请Ctrl+D收藏这个地址。**
