@@ -1,5 +1,4 @@
 **2018年9月30日好骚网最新地址： <br/>
-http://www.haosaow3.com<br/>
 http://www.haosaow4.com<br/>
 http://www.haosaow5.com<br/>
 http://www.haosaow6.com<br/>
