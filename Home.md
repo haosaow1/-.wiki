@@ -1,4 +1,4 @@
-**好骚网最新地址： **<br/>
+**好骚网最新地址：**<br/>
 **电信、联通、网通等线路**<br/>
 http://www.haosaow4.com<br/><br/>
 http://www.haosaow5.com<br/><br/>
