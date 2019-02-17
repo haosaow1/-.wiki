@@ -4,9 +4,11 @@ http://haosaow4.com<br/><br/>
 http://haosaow5.com<br/><br/>
 http://haosaow6.com<br/><br/>
 http://haosaow7.com<br/><br/>
+http://haosaow10.com<br/><br/>
 **移动线路**<br/>
 http://haosaow8.com<br/><br/>
 http://monaimobi2.com<br/><br/>
+http://haosaow11.com<br/><br/>
 **永久地址(需翻墙访问)：**<br/>
 haosaow1.com<br/>
 **友情提示：** 由于GFW的缘故，当您访问到一次被墙的域名之后，GFW通常会在5-20分钟内限制你的IP再次访问，请等待5-20分钟后再访问其他的线路，即可正常访问网站。或者有条件的话可以更换自己的IP。<br/>
